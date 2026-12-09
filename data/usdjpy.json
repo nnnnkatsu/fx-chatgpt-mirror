@@ -2,8 +2,8 @@
   "ok": true,
   "type": "analysis",
   "symbol": "USD/JPY",
-  "price": 160.7717,
-  "fetched_at_utc": "2026-12-09T00:03:07.153Z",
+  "price": 160.79411,
+  "fetched_at_utc": "2026-12-09T00:07:07.171Z",
   "cache_seconds": 60,
   "source": "Twelve Data",
   "analysis": {
@@ -14,90 +14,58 @@
         "interval_matches": true,
         "exchange_timezone": null,
         "latest_raw_datetimes": [
+          "2026-12-09 00:05:00",
+          "2026-12-09 00:04:00",
+          "2026-12-09 00:03:00",
+          "2026-12-09 00:02:00",
           "2026-12-09 00:01:00",
-          "2026-12-09 00:00:00",
-          "2026-12-08 23:59:00",
-          "2026-12-08 23:58:00",
-          "2026-12-08 23:57:00",
-          "2026-12-08 23:56:00"
+          "2026-12-09 00:00:00"
         ],
-        "checked_at_utc": "2026-12-09T00:03:07.005Z",
-        "latest_retained_at_utc": "2026-12-09T00:01:00Z",
-        "candle_age_at_response_seconds": 127.005,
-        "current_gate_valid_until_utc": "2026-12-09T00:07:00.000Z",
+        "checked_at_utc": "2026-12-09T00:07:07.017Z",
+        "latest_retained_at_utc": "2026-12-09T00:05:00Z",
+        "candle_age_at_response_seconds": 127.017,
+        "current_gate_valid_until_utc": "2026-12-09T00:11:00.000Z",
         "timestamp_basis": "provider_intraday_utc",
         "exact_session_open_verified": null
       },
       "timezone": "UTC",
-      "latest_candle_at_utc": "2026-12-09T00:01:00Z",
+      "latest_candle_at_utc": "2026-12-09T00:05:00Z",
       "candle_age_seconds": 127,
       "current_candle": {
-        "datetime": "2026-12-09 00:01:00",
-        "datetime_utc": "2026-12-09T00:01:00Z",
-        "open": 160.75294,
-        "high": 160.77723,
-        "low": 160.73949,
-        "close": 160.7411
+        "datetime": "2026-12-09 00:05:00",
+        "datetime_utc": "2026-12-09T00:05:00Z",
+        "open": 160.76346,
+        "high": 160.78743,
+        "low": 160.75645,
+        "close": 160.78049
       },
       "previous_closed_candle": {
-        "datetime": "2026-12-09 00:00:00",
-        "datetime_utc": "2026-12-09T00:00:00Z",
-        "open": 160.7531,
-        "high": 160.7542,
-        "low": 160.74733,
-        "close": 160.7542
+        "datetime": "2026-12-09 00:04:00",
+        "datetime_utc": "2026-12-09T00:04:00Z",
+        "open": 160.77038,
+        "high": 160.77038,
+        "low": 160.7612,
+        "close": 160.76354
       },
       "indicators": {
-        "rsi14": 46.96908,
+        "rsi14": 62.04593,
         "macd": {
-          "macd": -0.00014,
-          "signal": -0.00191,
-          "histogram": 0.00177
+          "macd": 0.00645,
+          "signal": 0.00212,
+          "histogram": 0.00433
         },
         "bollinger20": {
-          "upper": 160.76731,
-          "middle": 160.74316,
-          "lower": 160.719
+          "upper": 160.78106,
+          "middle": 160.74642,
+          "lower": 160.71178
         },
-        "atr14": 0.01258
+        "atr14": 0.01583
       },
       "structure": {
-        "recent_20_high": 160.77723,
+        "recent_20_high": 160.78943,
         "recent_20_low": 160.7208
       },
       "candles": [
-        {
-          "datetime": "2026-12-08 23:42:00",
-          "datetime_utc": "2026-12-08T23:42:00Z",
-          "open": 160.7469,
-          "high": 160.75939,
-          "low": 160.7469,
-          "close": 160.75662
-        },
-        {
-          "datetime": "2026-12-08 23:43:00",
-          "datetime_utc": "2026-12-08T23:43:00Z",
-          "open": 160.74698,
-          "high": 160.76454,
-          "low": 160.74698,
-          "close": 160.76235
-        },
-        {
-          "datetime": "2026-12-08 23:44:00",
-          "datetime_utc": "2026-12-08T23:44:00Z",
-          "open": 160.75912,
-          "high": 160.76238,
-          "low": 160.7529,
-          "close": 160.76232
-        },
-        {
-          "datetime": "2026-12-08 23:45:00",
-          "datetime_utc": "2026-12-08T23:45:00Z",
-          "open": 160.75937,
-          "high": 160.75937,
-          "low": 160.75243,
-          "close": 160.75285
-        },
         {
           "datetime": "2026-12-08 23:46:00",
           "datetime_utc": "2026-12-08T23:46:00Z",
@@ -225,6 +193,38 @@
           "high": 160.77723,
           "low": 160.73949,
           "close": 160.7411
+        },
+        {
+          "datetime": "2026-12-09 00:02:00",
+          "datetime_utc": "2026-12-09T00:02:00Z",
+          "open": 160.7464,
+          "high": 160.78943,
+          "low": 160.7464,
+          "close": 160.78516
+        },
+        {
+          "datetime": "2026-12-09 00:03:00",
+          "datetime_utc": "2026-12-09T00:03:00Z",
+          "open": 160.77478,
+          "high": 160.77478,
+          "low": 160.76996,
+          "close": 160.77024
+        },
+        {
+          "datetime": "2026-12-09 00:04:00",
+          "datetime_utc": "2026-12-09T00:04:00Z",
+          "open": 160.77038,
+          "high": 160.77038,
+          "low": 160.7612,
+          "close": 160.76354
+        },
+        {
+          "datetime": "2026-12-09 00:05:00",
+          "datetime_utc": "2026-12-09T00:05:00Z",
+          "open": 160.76346,
+          "high": 160.78743,
+          "low": 160.75645,
+          "close": 160.78049
         }
       ]
     },
@@ -235,66 +235,58 @@
         "interval_matches": true,
         "exchange_timezone": null,
         "latest_raw_datetimes": [
+          "2026-12-09 00:05:00",
           "2026-12-09 00:00:00",
           "2026-12-08 23:55:00",
           "2026-12-08 23:50:00",
           "2026-12-08 23:45:00",
-          "2026-12-08 23:40:00",
-          "2026-12-08 23:35:00"
+          "2026-12-08 23:40:00"
         ],
-        "checked_at_utc": "2026-12-09T00:03:06.988Z",
-        "latest_retained_at_utc": "2026-12-09T00:00:00Z",
-        "candle_age_at_response_seconds": 186.988,
-        "current_gate_valid_until_utc": "2026-12-09T00:10:00.000Z",
+        "checked_at_utc": "2026-12-09T00:07:07.023Z",
+        "latest_retained_at_utc": "2026-12-09T00:05:00Z",
+        "candle_age_at_response_seconds": 127.023,
+        "current_gate_valid_until_utc": "2026-12-09T00:15:00.000Z",
         "timestamp_basis": "provider_intraday_utc",
         "exact_session_open_verified": null
       },
       "timezone": "UTC",
-      "latest_candle_at_utc": "2026-12-09T00:00:00Z",
-      "candle_age_seconds": 186,
+      "latest_candle_at_utc": "2026-12-09T00:05:00Z",
+      "candle_age_seconds": 127,
       "current_candle": {
+        "datetime": "2026-12-09 00:05:00",
+        "datetime_utc": "2026-12-09T00:05:00Z",
+        "open": 160.76346,
+        "high": 160.78743,
+        "low": 160.75645,
+        "close": 160.78049
+      },
+      "previous_closed_candle": {
         "datetime": "2026-12-09 00:00:00",
         "datetime_utc": "2026-12-09T00:00:00Z",
         "open": 160.7531,
-        "high": 160.77723,
+        "high": 160.78943,
         "low": 160.73949,
-        "close": 160.7411
-      },
-      "previous_closed_candle": {
-        "datetime": "2026-12-08 23:55:00",
-        "datetime_utc": "2026-12-08T23:55:00Z",
-        "open": 160.73071,
-        "high": 160.75909,
-        "low": 160.7208,
-        "close": 160.75512
+        "close": 160.76354
       },
       "indicators": {
-        "rsi14": 47.98814,
+        "rsi14": 58.86009,
         "macd": {
-          "macd": -0.00133,
-          "signal": -0.00155,
-          "histogram": 0.00022
+          "macd": 0.00283,
+          "signal": -0.00043,
+          "histogram": 0.00326
         },
         "bollinger20": {
-          "upper": 160.78417,
-          "middle": 160.74194,
-          "lower": 160.69972
+          "upper": 160.7887,
+          "middle": 160.74703,
+          "lower": 160.70537
         },
-        "atr14": 0.02555
+        "atr14": 0.02672
       },
       "structure": {
         "recent_20_high": 160.80408,
         "recent_20_low": 160.68409
       },
       "candles": [
-        {
-          "datetime": "2026-12-08 22:25:00",
-          "datetime_utc": "2026-12-08T22:25:00Z",
-          "open": 160.7215,
-          "high": 160.72429,
-          "low": 160.69976,
-          "close": 160.70112
-        },
         {
           "datetime": "2026-12-08 22:30:00",
           "datetime_utc": "2026-12-08T22:30:00Z",
@@ -443,9 +435,17 @@
           "datetime": "2026-12-09 00:00:00",
           "datetime_utc": "2026-12-09T00:00:00Z",
           "open": 160.7531,
-          "high": 160.77723,
+          "high": 160.78943,
           "low": 160.73949,
-          "close": 160.7411
+          "close": 160.76354
+        },
+        {
+          "datetime": "2026-12-09 00:05:00",
+          "datetime_utc": "2026-12-09T00:05:00Z",
+          "open": 160.76346,
+          "high": 160.78743,
+          "low": 160.75645,
+          "close": 160.78049
         }
       ]
     },
@@ -463,23 +463,23 @@
           "2026-12-08 23:00:00",
           "2026-12-08 22:45:00"
         ],
-        "checked_at_utc": "2026-12-09T00:03:06.997Z",
+        "checked_at_utc": "2026-12-09T00:07:07.008Z",
         "latest_retained_at_utc": "2026-12-09T00:00:00Z",
-        "candle_age_at_response_seconds": 186.997,
+        "candle_age_at_response_seconds": 427.008,
         "current_gate_valid_until_utc": "2026-12-09T00:20:00.000Z",
         "timestamp_basis": "provider_intraday_utc",
         "exact_session_open_verified": null
       },
       "timezone": "UTC",
       "latest_candle_at_utc": "2026-12-09T00:00:00Z",
-      "candle_age_seconds": 186,
+      "candle_age_seconds": 427,
       "current_candle": {
         "datetime": "2026-12-09 00:00:00",
         "datetime_utc": "2026-12-09T00:00:00Z",
         "open": 160.7531,
-        "high": 160.77723,
+        "high": 160.78943,
         "low": 160.73949,
-        "close": 160.7411
+        "close": 160.78049
       },
       "previous_closed_candle": {
         "datetime": "2026-12-08 23:45:00",
@@ -490,18 +490,18 @@
         "close": 160.75512
       },
       "indicators": {
-        "rsi14": 49.88088,
+        "rsi14": 57.91087,
         "macd": {
-          "macd": 0.00634,
-          "signal": 0.01081,
-          "histogram": -0.00446
+          "macd": 0.00949,
+          "signal": 0.01144,
+          "histogram": -0.00195
         },
         "bollinger20": {
-          "upper": 160.80525,
-          "middle": 160.75936,
-          "lower": 160.71347
+          "upper": 160.8073,
+          "middle": 160.76133,
+          "lower": 160.71536
         },
-        "atr14": 0.04315
+        "atr14": 0.04403
       },
       "structure": {
         "recent_20_high": 160.81023,
@@ -664,9 +664,9 @@
           "datetime": "2026-12-09 00:00:00",
           "datetime_utc": "2026-12-09T00:00:00Z",
           "open": 160.7531,
-          "high": 160.77723,
+          "high": 160.78943,
           "low": 160.73949,
-          "close": 160.7411
+          "close": 160.78049
         }
       ]
     },
@@ -684,23 +684,23 @@
           "2026-12-08 20:00:00",
           "2026-12-08 19:00:00"
         ],
-        "checked_at_utc": "2026-12-09T00:03:07.002Z",
+        "checked_at_utc": "2026-12-09T00:07:07.020Z",
         "latest_retained_at_utc": "2026-12-09T00:00:00Z",
-        "candle_age_at_response_seconds": 187.002,
+        "candle_age_at_response_seconds": 427.02,
         "current_gate_valid_until_utc": "2026-12-09T01:05:00.000Z",
         "timestamp_basis": "provider_intraday_utc",
         "exact_session_open_verified": null
       },
       "timezone": "UTC",
       "latest_candle_at_utc": "2026-12-09T00:00:00Z",
-      "candle_age_seconds": 187,
+      "candle_age_seconds": 427,
       "current_candle": {
         "datetime": "2026-12-09 00:00:00",
         "datetime_utc": "2026-12-09T00:00:00Z",
         "open": 160.7531,
-        "high": 160.77723,
+        "high": 160.78943,
         "low": 160.73949,
-        "close": 160.7411
+        "close": 160.78049
       },
       "previous_closed_candle": {
         "datetime": "2026-12-08 23:00:00",
@@ -711,18 +711,18 @@
         "close": 160.75512
       },
       "indicators": {
-        "rsi14": 58.02986,
+        "rsi14": 61.19995,
         "macd": {
-          "macd": 0.06356,
-          "signal": 0.05782,
-          "histogram": 0.00574
+          "macd": 0.0667,
+          "signal": 0.05845,
+          "histogram": 0.00825
         },
         "bollinger20": {
-          "upper": 160.85093,
-          "middle": 160.67443,
-          "lower": 160.49792
+          "upper": 160.85667,
+          "middle": 160.6764,
+          "lower": 160.49612
         },
-        "atr14": 0.09965
+        "atr14": 0.10052
       },
       "structure": {
         "recent_20_high": 160.84462,
@@ -885,9 +885,9 @@
           "datetime": "2026-12-09 00:00:00",
           "datetime_utc": "2026-12-09T00:00:00Z",
           "open": 160.7531,
-          "high": 160.77723,
+          "high": 160.78943,
           "low": 160.73949,
-          "close": 160.7411
+          "close": 160.78049
         }
       ]
     },
@@ -905,23 +905,23 @@
           "2026-12-08 08:00:00",
           "2026-12-08 04:00:00"
         ],
-        "checked_at_utc": "2026-12-09T00:03:07.003Z",
+        "checked_at_utc": "2026-12-09T00:07:07.008Z",
         "latest_retained_at_utc": "2026-12-09T00:00:00Z",
-        "candle_age_at_response_seconds": 187.003,
+        "candle_age_at_response_seconds": 427.008,
         "current_gate_valid_until_utc": "2026-12-09T04:05:00.000Z",
         "timestamp_basis": "provider_intraday_utc",
         "exact_session_open_verified": null
       },
       "timezone": "UTC",
       "latest_candle_at_utc": "2026-12-09T00:00:00Z",
-      "candle_age_seconds": 187,
+      "candle_age_seconds": 427,
       "current_candle": {
         "datetime": "2026-12-09 00:00:00",
         "datetime_utc": "2026-12-09T00:00:00Z",
         "open": 160.7531,
-        "high": 160.77723,
+        "high": 160.78943,
         "low": 160.73949,
-        "close": 160.7411
+        "close": 160.78049
       },
       "previous_closed_candle": {
         "datetime": "2026-12-08 20:00:00",
@@ -932,18 +932,18 @@
         "close": 160.75512
       },
       "indicators": {
-        "rsi14": 55.15769,
+        "rsi14": 56.2231,
         "macd": {
-          "macd": 0.07294,
-          "signal": 0.07894,
-          "histogram": -0.00601
+          "macd": 0.07608,
+          "signal": 0.07957,
+          "histogram": -0.00349
         },
         "bollinger20": {
-          "upper": 161.08778,
-          "middle": 160.66759,
-          "lower": 160.2474
+          "upper": 161.09148,
+          "middle": 160.66956,
+          "lower": 160.24764
         },
-        "atr14": 0.26188
+        "atr14": 0.26275
       },
       "structure": {
         "recent_20_high": 161.17219,
@@ -1106,9 +1106,9 @@
           "datetime": "2026-12-09 00:00:00",
           "datetime_utc": "2026-12-09T00:00:00Z",
           "open": 160.7531,
-          "high": 160.77723,
+          "high": 160.78943,
           "low": 160.73949,
-          "close": 160.7411
+          "close": 160.78049
         }
       ]
     },
@@ -1126,16 +1126,16 @@
           "2026-12-05",
           "2026-12-04"
         ],
-        "checked_at_utc": "2026-12-09T00:03:07.153Z",
+        "checked_at_utc": "2026-12-09T00:07:07.171Z",
         "latest_retained_at_utc": "2026-12-08T13:00:00.000Z",
-        "candle_age_at_response_seconds": 39787.153,
+        "candle_age_at_response_seconds": 40027.171,
         "current_gate_valid_until_utc": "2026-12-09T13:05:00.000Z",
         "timestamp_basis": "exchange_date_midnight",
         "exact_session_open_verified": false
       },
       "timezone": "UTC",
       "latest_candle_at_utc": "2026-12-08T13:00:00.000Z",
-      "candle_age_seconds": 39787,
+      "candle_age_seconds": 40027,
       "current_candle": {
         "datetime": "2026-12-09",
         "datetime_utc": "2026-12-08T13:00:00.000Z",
@@ -1145,7 +1145,7 @@
         "open": 160.78524,
         "high": 160.81023,
         "low": 160.67631,
-        "close": 160.7411
+        "close": 160.78049
       },
       "previous_closed_candle": {
         "datetime": "2026-12-08",
@@ -1159,16 +1159,16 @@
         "close": 160.78394
       },
       "indicators": {
-        "rsi14": 62.6307,
+        "rsi14": 63.14712,
         "macd": {
-          "macd": 0.58794,
-          "signal": 0.5164,
-          "histogram": 0.07154
+          "macd": 0.59108,
+          "signal": 0.51703,
+          "histogram": 0.07405
         },
         "bollinger20": {
-          "upper": 161.23164,
-          "middle": 159.83433,
-          "lower": 158.43702
+          "upper": 161.23882,
+          "middle": 159.8363,
+          "lower": 158.43378
         },
         "atr14": 0.78632
       },
@@ -1395,7 +1395,7 @@
           "open": 160.78524,
           "high": 160.81023,
           "low": 160.67631,
-          "close": 160.7411
+          "close": 160.78049
         }
       ]
     }
@@ -1405,9 +1405,9 @@
   "_mirror": {
     "schema_version": "2.0",
     "via": "sakura-v3.1",
-    "mirrored_at_utc": "2026-12-09T00:03:08.190Z",
+    "mirrored_at_utc": "2026-12-09T00:07:08.680Z",
     "source_generated_at_available": false,
-    "source_sha256": "deaad18581806fd16010484f8222f52a5466646c35498aaf9d26faff75cd48a7",
+    "source_sha256": "48757abbda1c3297f52e9280b9e44ceaffa66af5de480dcc7eb66522d726521f",
     "mode": "sakura-local-cache",
     "schedule_seconds": 120,
     "delivery": "cache-event-with-cron-fallback"
